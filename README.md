@@ -23,7 +23,7 @@ https://cdn.jsdelivr.net/gh/algae1217aglae-ui/tavo-themes@main/assets/<檔名>
 ## 怎麼用
 
 在 Tavo 匯入主題檔（`.thm`）就好，主題會自己從這裡讀圖。
-場景卡是另外一個插件（`蝶 · 場景卡`），要一起裝，主題才會出現場景卡。
+場景卡是另外一個插件（`蝶 · 場景卡`），檔案在 `plugin/`，要一起裝，主題才會出現場景卡。
 
 ## 字型
 
